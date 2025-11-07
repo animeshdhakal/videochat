@@ -1,0 +1,58 @@
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+.main {
+	display: flex;
+	height: 100vh;
+	flex-direction: column;
+
+}
+
+#videos {
+	width: 100vw;
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+}
+
+video {
+	width: 40vw;
+	margin: 10px;
+}
+
+#controls {
+	width: 100vw;
+	position: relative;
+	text-align: center;
+	margin-top: auto;
+	margin-bottom: 40px;
+}
+
+i {
+	font-size: 20px;
+	color: white;
+}
+
+button {
+	border: none;
+	background-color: black;
+	width: 50px;
+	height: 50px;
+	border-radius: 40px;
+	margin-left: 20px;
+}
+
+.disabled::before {
+	content: "";
+	background-color: red;
+	width: 2px;
+	height: 50px;
+	bottom: 0;
+	position: absolute;
+	margin-left: 8px;
+	transform: rotate(-30deg);
+	text-align: center;
+}

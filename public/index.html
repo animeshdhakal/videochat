@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<link rel="shortcut icon" href="#">
+	<link rel="stylesheet" href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css" integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p"
+	 crossorigin="anonymous" />
+	<link rel="stylesheet" href="style.css">
+	<title>Video Chat App By Animesh Dhakal</title>
+</head>
+
+<body>
+	<div class="main">
+		<div id="videos">
+      
+		</div>
+		<div id="controls" style="display: none;">
+			<button onclick="audioControl()" id="audiocon" title="Mute/Unmute"><i class="fas fa-microphone"></i></button>
+      <button onclick="shareScreen()" id="shareScreen" title="Share Screen" style="display: none;"><i class="fas fa-share"></i></button>
+      <button onclick="switchCamera()" id="switchCamera" title="Switch Camera" style="display: none;"><i class="fas fa-repeat-alt"></i></button>
+      <button onclick="videoControl()" id="videocon" title="Start/Stop Video"><i class="fas fa-video" ></i></button>
+    </div>
+  </div>
+  <script src="https://cdn.socket.io/4.1.2/socket.io.min.js" integrity="sha384-toS6mmwu70G0fw54EGlWWeA4z3dyJ+dlXBtSURSKN4vyRFOcxd3Bzjj/AoOwY+Rg" crossorigin="anonymous"></script>
+  <script src="app.js"></script>
+</body>
+</html>
